@@ -1,0 +1,26 @@
+{
+  "name": "apify-lead-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Collect business leads in Japan via Apify Google Maps scraping, dedupe them, and export CSV/JSON.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "apify-client": "^2.9.5",
+    "commander": "^12.1.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}
